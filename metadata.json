@@ -1,0 +1,8 @@
+{
+  "name": "Chaudhary Car Rental",
+  "description": "Book 5-seater sedans, rugged SUVs, 7-seater MPVs, and executive luxury cars with Chaudhary Car Rental. Instant WhatsApp confirmation with Rohit Chaudhary and Ashish Sharma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
